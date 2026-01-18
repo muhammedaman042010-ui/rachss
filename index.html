@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAC HSS Katameri | Official School Website</title>
+    <style>
+        /* Modern Academic Theme */
+        :root {
+            --primary-blue: #003366; /* Deep School Blue */
+            --accent-gold: #f1c40f;
+            --white: #ffffff;
+            --light-gray: #f8f9fa;
+            --text-dark: #2c3e50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-gray);
+            color: var(--text-dark);
+        }
+
+        /* Top Header */
+        header {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 25px 5%;
+            text-align: center;
+            border-bottom: 4px solid var(--accent-gold);
+        }
+
+        .school-name { font-size: 2.5rem; margin: 0; letter-spacing: 1px; }
+        .school-loc { font-size: 1.1rem; opacity: 0.9; margin-top: 5px; }
+
+        /* Navigation */
+        nav {
+            background: #002244;
+            display: flex;
+            justify-content: center;
+            padding: 12px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            margin: 0 10px;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--accent-gold); }
+
+        /* Hero Banner */
+        .hero {
+            background: linear-gradient(rgba(0,51,102,0.7), rgba(0,51,102,0.7)), 
+                        url('https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* Main Layout */
+        .main-container {
+            max-width: 1200px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            padding: 0 20px;
+        }
+
+        .section-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 25px;
+        }
+
+        h2 { color: var(--primary-blue); border-bottom: 2px solid var(--accent-gold); display: inline-block; margin-bottom: 20px; }
+
+        /* Notice Board */
+        .notice-board {
+            background: #fffbe6;
+            border: 1px solid #ffe58f;
+        }
+
+        .scrolling-news {
+            background: var(--accent-gold);
+            color: #000;
+            padding: 10px;
+            font-weight: bold;
+        }
+
+        /* Buttons */
+        .btn {
+            background: var(--primary-blue);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #111;
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .main-container { grid-template-columns: 1fr; }
+            .school-name { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 class="school-name">RAC HIGHER SECONDARY SCHOOL</h1>
+    <div class="school-loc">KATAMERI, KOZHIKODE, KERALA - 673542</div>
+</header>
+
+<div class="scrolling-news">
+    <marquee>Notice: Higher Secondary Admission 2026 Process Started | SSLC Model Exams Begin Next Week | Annual Sports Meet Postponed to Friday</marquee>
+</div>
+
+<nav>
+    <a href="file:///C:/Users/MY%20PC/OneDrive/Desktop/index.html">Home</a>
+    <a href="file:///C:/Users/MY%20PC/OneDrive/Desktop/about.html">About School</a>
+    <a href="file:///C:/Users/MY%20PC/OneDrive/Desktop/facilities.html">Facilities</a>
+    <a href="file:///C:/Users/MY%20PC/OneDrive/Desktop/contact.html">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Quality Education, Rooted in Values</h1>
+    <p>Empowering the next generation of Katameri since decades.</p>
+    <a href="file:///C:/Users/MY%20PC/OneDrive/Desktop/ab.html" class="btn" style="background: var(--accent-gold); color: #000;">Learn More</a>
+</section>
+
+<div class="main-container">
+    <main>
+        <div id="about" class="section-card">
+            <h2>Welcome to RAC HSS Katameri</h2>
+            <p>RAC HSS Katameri has been a beacon of knowledge in the Kozhikode district, providing quality education to thousands of students. Our school is committed to fostering academic excellence and moral values.</p>
+            <p>We offer classes from Primary to Higher Secondary levels with dedicated wings for Science, Commerce, and Humanities.</p>
+        </div>
+
+        <div id="facilities" class="section-card">
+            <h2>Our Facilities</h2>
+            <ul>
+                <li>Modern Science Laboratories (Physics, Chemistry, Bio)</li>
+                <li>Computer Lab with High-Speed Internet</li>
+                <li>Extensive Library & Reading Room</li>
+                <li>Vast Playground for Football and Athletics</li>
+                <li>Smart Classrooms</li>
+            </ul>
+        </div>
+    </main>
+
+    <aside>
+        <div class="section-card notice-board">
+            <h2>Notice Board</h2>
+            <p><strong>• JAN 21:</strong> SSLC Pre Model.</p>
+            <hr>
+            <p><strong>• Feb 15:</strong> SSLC MODEL EXAM START.</p>
+            <hr>
+            <p><strong>• Mar 05:</strong> PUBLIC EXAM.</p>
+        </div>
+
+        <div class="section-card">
+            <h2>Contact Info</h2>
+            <p><strong>Address:</strong><br>Katameri PO, Villiappally (via),<br>Kozhikode, Kerala</p>
+            <p><strong>Phone:</strong> 0496 253XXXX</p>
+            <p><strong>Email:</strong> rachsskatameri@gmail.com</p>
+        </div>
+    </aside>
+</div>
+
+<footer>
+    <p>&copy; 2026 RAC Higher Secondary School Katameri. Developed for School Project.</p>
+</footer>
+
+</body>
+</html>
